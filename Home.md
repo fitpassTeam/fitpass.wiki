@@ -6,7 +6,7 @@
 
 ## 주요기능
 * [사용자 기능 (User, Auth)](https://github.com/fitpassTeam/fitpass/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B8%B0%EB%8A%A5-(User,-Auth))
-
+* [예약 시스템 (Reservation System)](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C-(Reservation-System))
 
 ## 기술적 의사 결정
 
