@@ -5,7 +5,7 @@
 ***
 
 ## 주요기능
-* [사용자 기능](https://github.com/fitpassTeam/fitpass/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B8%B0%EB%8A%A5-(User,-Auth))
+* [사용자 기능 (User, Auth)](https://github.com/fitpassTeam/fitpass/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B8%B0%EB%8A%A5-(User,-Auth))
 
 ## 기술적 의사 결정
 
