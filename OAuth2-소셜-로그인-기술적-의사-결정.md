@@ -254,8 +254,4 @@ public class CustomOAuth2User implements OAuth2User {
     - **문제**: OAuth2 플로우 중 원래 페이지 정보 손실
     - **해결**: 쿠키 기반 상태 보존 (`RedirectUrlCookieFilter`)
 
-[[https://velog.io/@todok0317/FitPass-OAuth2-소셜로그인-기능-구현-Google](https://velog.io/@todok0317/FitPass-OAuth2-%EC%86%8C%EC%85%9C%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-Google)](https://velog.io/@todok0317/FitPass-OAuth2-%EC%86%8C%EC%85%9C%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-Google)
-
-</aside>
-
-</aside>
+[[FitPass] OAuth2 소셜로그인 기능 구현 (Google)-todok0317](https://velog.io/@todok0317/FitPass-OAuth2-소셜로그인-기능-구현-Google)
