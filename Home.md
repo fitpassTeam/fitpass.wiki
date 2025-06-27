@@ -17,7 +17,12 @@
 * [좋아요 시스템 (Like System)](https://github.com/fitpassTeam/fitpass/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%9C%EC%8A%A4%ED%85%9C-(Like-System))
 
 ## 기술적 의사 결정
+* [OAuth2 소셜 로그인 기술적 의사 결정] (https://github.com/fitpassTeam/fitpass/wiki/OAuth2-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
+
 
 ## 트러블 슈팅
+* [예약 생성 동시성 제어 - 트랜잭션과 락 획득 순서를 바꿔서 해결](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%83%9D%EC%84%B1-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98%EA%B3%BC-%EB%9D%BD-%ED%9A%8D%EB%93%9D-%EC%88%9C%EC%84%9C%EB%A5%BC-%EB%B0%94%EA%BF%94%EC%84%9C-%ED%95%B4%EA%B2%B0)
+* [예약 상태 관리 - 자동화된 상태 변경 및 승인 프로세스 개선](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%EC%9E%90%EB%8F%99%ED%99%94%EB%90%9C-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%EC%8A%B9%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EA%B0%9C%EC%84%A0)
+
 
 ## 성능 테스트
