@@ -51,7 +51,7 @@ public class OAuth2SuccessHandler {
 
 ### 시스템 플로우
 
-![image.png](attachment:a7e442b1-aee8-46fb-bf89-67f87eaa3824:image.png)
+![image](https://github.com/user-attachments/assets/87d0476f-6085-4aae-9b56-87c0bc3a04f7)
 
 ---
 
