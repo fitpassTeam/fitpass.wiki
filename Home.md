@@ -19,6 +19,7 @@
 ## 기술적 의사 결정
 * [OAuth2 소셜 로그인 기술적 의사 결정](https://github.com/fitpassTeam/fitpass/wiki/OAuth2-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
 * [스케줄러 시스템 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/%EC%8A%A4%EC%BC%80%EC%A4%84%EB%9F%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
+* [예약 시스템 락(Lock) 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%9D%BD(Lock)-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 
 
 ## 트러블 슈팅
