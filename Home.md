@@ -11,7 +11,7 @@
 * 포인트 시스템
 * [운동 목표 설정 기능 (FitnessGoal)](https://github.com/fitpassTeam/fitpass/wiki/%EC%9A%B4%EB%8F%99-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95-%EA%B8%B0%EB%8A%A5-(FitnessGoal))
 * 소통 및 커뮤니티
-* [리뷰 및 평가](https://github.com/fitpassTeam/fitpass/wiki/%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%8F%89%EA%B0%80-%EA%B8%B0%EB%8A%A5-(Review-&-Rating))
+* [리뷰 및 평가 기능 (Review & Rating)](https://github.com/fitpassTeam/fitpass/wiki/%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%8F%89%EA%B0%80-%EA%B8%B0%EB%8A%A5-(Review-&-Rating))
 * [검색 기능 (Search Service)](https://github.com/fitpassTeam/fitpass/wiki/%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5-(Search-Service))
 * [알림 서비스 기능 (Notification Service)](https://github.com/fitpassTeam/fitpass/wiki/%EC%95%8C%EB%A6%BC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%EB%8A%A5-(Notification-Service))
 
