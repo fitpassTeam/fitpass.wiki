@@ -26,6 +26,10 @@ domain/notify/
 └── config/
     └── NotificationConfig.java            # Redis 구독 설정
 ```
+
+## 주요 플로우:
+SSE 연결 수립 → 알림 발생 → Redis 발행 → 구독자 수신 → DB 저장 → 실시간 전송 → 클라이언트 수신
+
 ## 주요기능
 ### 실시간 알림 전송
 - SSE(Server-Sent Events)를 통한 실시간 통신
