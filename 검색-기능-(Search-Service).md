@@ -200,7 +200,7 @@ public KeyGenerator customKeyGenerator() {
 ## 데이터베이스 쿼리 최적화
 
 ### 헬스장 검색 쿼리
-```sql
+```
 SELECT g FROM Gym g 
 WHERE g.name LIKE %:keyword%
 ORDER BY g.id
