@@ -14,8 +14,8 @@ Page<Gym> findByGymName(@Param("keyword") String keyword, Pageable pageable);
 
 @Query("SELECT p FROM Post p WHERE p.gym.id = :gymId AND p.postType = :postType ORDER BY p.createdAt DESC")
 List<Post> findByGymIdAndPostType(@Param("gymId")Long gymId, @Param("postType") PostType postType);
-하지만 다음과 같은 복잡한 조건이 포함된 쿼리를 마주하며 문제에 부딪혔습니다.
 ```
+하지만 다음과 같은 복잡한 조건이 포함된 쿼리를 마주하며 문제에 부딪혔습니다.
 
 ```java
 @Query("SELECT p FROM Post p WHERE p.postStatus <> 'DELETED' AND (p.title LIKE %:keyword% OR p.content LIKE %:keyword%)")
@@ -34,9 +34,10 @@ Query Method의 경우 조건을 메서드 이름만으로 표현해야 하기 �
 ```java
 
 Page<Post> findByPostStatusNotAndTitleContainingOrContentContaining(PostStatus postStatus, String keyword1, String keyword2, Pageable pageable);
-그러나 이 메서드는 다음과 같이 해석됩니다:
 
 ```
+
+그러나 이 메서드는 다음과 같이 해석됩니다:
 
 ```sql
 
