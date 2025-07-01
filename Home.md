@@ -20,7 +20,7 @@
 * [OAuth2 소셜 로그인 기술적 의사 결정](https://github.com/fitpassTeam/fitpass/wiki/OAuth2-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
 * [스케줄러 시스템 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/%EC%8A%A4%EC%BC%80%EC%A4%84%EB%9F%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [예약 시스템 락(Lock) 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%9D%BD(Lock)-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
-*[토스페이먼츠를 활용한 포인트 충전 시스템 구축기](https://github.com/fitpassTeam/fitpass/wiki/%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%B6%A9%EC%A0%84-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0)
+* [토스페이먼츠를 활용한 포인트 충전 시스템 구축기](https://github.com/fitpassTeam/fitpass/wiki/%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%B6%A9%EC%A0%84-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0)
 * [Redis Pub Sub 기반 즉시 알림 시스템 도입 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/Redis-Pub-Sub-%EA%B8%B0%EB%B0%98-%EC%A6%89%EC%8B%9C-%EC%95%8C%EB%A6%BC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%8F%84%EC%9E%85-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [Redis 도입 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/Redis-%EB%8F%84%EC%9E%85-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [모니터링 기술 선택 의사 결정](https://github.com/fitpassTeam/fitpass/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
