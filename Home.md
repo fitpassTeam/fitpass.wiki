@@ -31,7 +31,9 @@
 * [예약 상태 관리 - 자동화된 상태 변경 및 승인 프로세스 개선](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%EC%9E%90%EB%8F%99%ED%99%94%EB%90%9C-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%EC%8A%B9%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EA%B0%9C%EC%84%A0)
 * [Prometheus Grafana Query Exporter 구성 중 발생한 문제 해결 과정](https://github.com/fitpassTeam/fitpass/wiki/Prometheus---Grafana---Query-Exporter-%EA%B5%AC%EC%84%B1-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
 * [검색 기능에서 QueryMethod 사용 시 마주한 문제와 선택](https://github.com/fitpassTeam/fitpass/wiki/%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5%EC%97%90%EC%84%9C-QueryMethod-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%EB%A7%88%EC%A3%BC%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%EC%84%A0%ED%83%9D)
+* [예약 시스템에서 Master‐Replica와 분산 락 적용 중 발생한 문제](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%97%90%EC%84%9C-Master%E2%80%90Replica%EC%99%80-%EB%B6%84%EC%82%B0-%EB%9D%BD-%EC%A0%81%EC%9A%A9-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 
 
 ## 성능 테스트
 * [K6로 테스트 해본 예약 동시성 성능 테스트](https://github.com/fitpassTeam/fitpass/wiki/K6%EB%A1%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%95%B4%EB%B3%B8-%EC%98%88%EC%95%BD-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+* [체육관 검색 API 성능 비교 보고서 (v1: 캐시 vs v2: 인메모리)](https://github.com/fitpassTeam/fitpass/wiki/%EC%B2%B4%EC%9C%A1%EA%B4%80-%EA%B2%80%EC%83%89-API-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90-%EB%B3%B4%EA%B3%A0%EC%84%9C-(v1:-%EC%BA%90%EC%8B%9C-vs-v2:-%EC%9D%B8%EB%A9%94%EB%AA%A8%EB%A6%AC))
