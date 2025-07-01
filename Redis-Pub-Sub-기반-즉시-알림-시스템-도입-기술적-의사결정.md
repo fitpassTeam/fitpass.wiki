@@ -21,6 +21,7 @@
 public enum NotificationType {
     YATA, REVIEW, CHAT, RESERVATION, MEMBERSHIP
 }
+```
 
 - 예약 생성/수정/취소 알림
 
@@ -30,7 +31,6 @@ public enum NotificationType {
 
 - 향후 확장 가능
 
----
 
 현재 Redis Pub/Sub 아키텍처 및 구현
 시스템 구조
