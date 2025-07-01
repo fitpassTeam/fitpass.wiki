@@ -1,4 +1,4 @@
-# FitPass 1:1 채팅 기능에서 WebSocket + STOMP 적용 중 발생한 문제
+# 1:1 채팅 기능에서 WebSocket + STOMP 적용 중 발생한 문제
 
 **문제 상황**
 
