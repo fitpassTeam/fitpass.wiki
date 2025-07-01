@@ -35,7 +35,7 @@ public enum NotificationType {
 현재 Redis Pub/Sub 아키텍처 및 구현
 시스템 구조
 ```java
-비즈니스 로직(Service) ─▶ NotificationPublisher ─▶ Redis Pub/Sub 채널 ─▶ NotificationSubscriber ─▶ SSE Emitter (실시간 전송)
+비즈니스 로직(Service) ─▶ NotificationPublisher ─▶ Redis Pub/Sub 채널 ─▶ NotificationSubscriber ─▶ SSE Emitter (즉시 전송)
 ```
 ### 주요 컴포넌트
 **NotificationPublisher**
