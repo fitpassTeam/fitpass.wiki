@@ -25,6 +25,7 @@
 * [Redis Pub Sub 기반 즉시 알림 시스템 도입 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/Redis-Pub-Sub-%EA%B8%B0%EB%B0%98-%EC%A6%89%EC%8B%9C-%EC%95%8C%EB%A6%BC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%8F%84%EC%9E%85-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [Redis 도입 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/Redis-%EB%8F%84%EC%9E%85-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [모니터링 기술 선택 의사 결정](https://github.com/fitpassTeam/fitpass/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
+* [1:1 실시간 채팅 기능 - 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/1:1-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 
 
 
@@ -34,6 +35,7 @@
 * [Prometheus Grafana Query Exporter 구성 중 발생한 문제 해결 과정](https://github.com/fitpassTeam/fitpass/wiki/Prometheus---Grafana---Query-Exporter-%EA%B5%AC%EC%84%B1-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
 * [검색 기능에서 QueryMethod 사용 시 마주한 문제와 선택](https://github.com/fitpassTeam/fitpass/wiki/%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5%EC%97%90%EC%84%9C-QueryMethod-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%EB%A7%88%EC%A3%BC%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%EC%84%A0%ED%83%9D)
 * [예약 시스템에서 Master‐Replica와 분산 락 적용 중 발생한 문제](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%97%90%EC%84%9C-Master%E2%80%90Replica%EC%99%80-%EB%B6%84%EC%82%B0-%EB%9D%BD-%EC%A0%81%EC%9A%A9-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
+* [1:1 채팅 기능에서 WebSocket STOMP 적용 중 발생한 문제](https://github.com/fitpassTeam/fitpass/wiki/1:1-%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5%EC%97%90%EC%84%9C-WebSocket---STOMP-%EC%A0%81%EC%9A%A9-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 
 
 ## 성능 테스트
