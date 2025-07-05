@@ -29,6 +29,7 @@
 * [프론트엔드(React) 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C(React)-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [SSE 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/SSE-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 * [S3 이미지 저장소 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/S3-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%80%EC%9E%A5%EC%86%8C-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
+* [Docker를 활용한 CI/CD 구축 - 기술적 의사결정](https://github.com/fitpassTeam/fitpass/wiki/Docker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-CD-%EA%B5%AC%EC%B6%95-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 
 
 
