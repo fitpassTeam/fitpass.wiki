@@ -146,4 +146,4 @@ React + SPA + React Query + Tailwind CSS 조합은 다음의 목표를 동시에
 - 단독 개발 체계에 맞춘 높은 생산성
 - 향후 확장을 고려한 유연한 구조
 
-[프론트엔드(React) 기술적 의사결정]([https://velog.io/@hosung77/기술적-의사결정-React](https://velog.io/@hosung77/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-React)
+[프론트엔드(React) 기술적 의사결정](https://velog.io/@hosung77/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-React)
