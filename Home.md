@@ -40,6 +40,8 @@
 * [예약 시스템에서 Master‐Replica와 분산 락 적용 중 발생한 문제](https://github.com/fitpassTeam/fitpass/wiki/%EC%98%88%EC%95%BD-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%97%90%EC%84%9C-Master%E2%80%90Replica%EC%99%80-%EB%B6%84%EC%82%B0-%EB%9D%BD-%EC%A0%81%EC%9A%A9-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 * [1:1 채팅 기능에서 WebSocket STOMP 적용 중 발생한 문제](https://github.com/fitpassTeam/fitpass/wiki/1:1-%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5%EC%97%90%EC%84%9C-WebSocket---STOMP-%EC%A0%81%EC%9A%A9-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 * [S3 이미지 업로드 성능 트러블슈팅 ‐ Presigned URL 도입](https://github.com/fitpassTeam/fitpass/wiki/S3-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%84%B1%EB%8A%A5-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-Presigned-URL-%EB%8F%84%EC%9E%85)
+* [Docker Compose 구성 파일 분리로 인한 Spring Boot 실행 에러 트러블슈팅](https://github.com/fitpassTeam/fitpass/wiki/Docker-Compose-%EA%B5%AC%EC%84%B1-%ED%8C%8C%EC%9D%BC-%EB%B6%84%EB%A6%AC%EB%A1%9C-%EC%9D%B8%ED%95%9C-Spring-Boot-%EC%8B%A4%ED%96%89-%EC%97%90%EB%9F%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
+* [RedisTemplate 직렬화 오류 트러블슈팅 (LocalDateTime, Hibernate Proxy 이슈)](https://github.com/fitpassTeam/fitpass/wiki/RedisTemplate-%EC%A7%81%EB%A0%AC%ED%99%94-%EC%98%A4%EB%A5%98-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-(LocalDateTime,-Hibernate-Proxy-%EC%9D%B4%EC%8A%88))
 
 
 ## 성능 테스트
