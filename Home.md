@@ -16,6 +16,7 @@
 * [검색 기능 (Search Service)](https://github.com/fitpassTeam/fitpass/wiki/%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5-(Search-Service))
 * [알림 서비스 기능 (Notification Service)](https://github.com/fitpassTeam/fitpass/wiki/%EC%95%8C%EB%A6%BC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%EB%8A%A5-(Notification-Service))
 * [좋아요 시스템 (Like System)](https://github.com/fitpassTeam/fitpass/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%9C%EC%8A%A4%ED%85%9C-(Like-System))
+* [댓글 시스템 (Comment System)](https://github.com/fitpassTeam/fitpass/wiki/%EB%8C%93%EA%B8%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-(Comment-System))
 
 ## 기술적 의사 결정
 * [OAuth2 소셜 로그인 기술적 의사 결정](https://github.com/fitpassTeam/fitpass/wiki/OAuth2-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
