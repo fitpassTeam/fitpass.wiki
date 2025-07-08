@@ -187,4 +187,4 @@ redisDao.saveNotifyToRedis(receiverId, notification);
 
 - 대안 대비 적절한 기술 수준과 비용 효과성 보유
 
-
+[Redis Pub Sub 기반 즉시 알림 시스템 도입 기술적 의사결정](https://velog.io/@flowercat95/%EA%B8%B0%EC%88%A0-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95-Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-PubSub-%EC%95%8C%EB%A6%BC-%EC%84%9C%EB%B9%84%EC%8A%A4)
